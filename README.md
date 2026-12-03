@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Tim
 
-<!--
-**timothyjames-code/timothyjames-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+PharmD turned developer based in Charlotte, NC, focused on healthcare technology.
 
-Here are some ideas to get you started:
+**Stack:** React, TypeScript, Next.js, Node.js, Python, React Query, REST APIs. Learning SQL.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Background:** Staff Software Engineer (contract, remote) at Metaverse HQ, 2024-2025; four-year PharmD; pharmacy practice experience.
+
+**Projects**
+- [Portfolio](https://github.com/timothyjames-code/Portfolio): my portfolio site, live at https://timothyjames.vercel.app
+- [Airbnb-clone](https://github.com/timothyjames-code/Airbnb-clone): a practice listings app
+
+**Contact:** [LinkedIn](https://www.linkedin.com/in/timothycorwin/)
